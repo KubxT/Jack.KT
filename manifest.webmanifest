@@ -1,0 +1,12 @@
+{
+    "name": "Jack.KubxT",
+    "short_name": "Jack.KubxT",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "./apple-touch-icon.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        }
+    ]
+}
