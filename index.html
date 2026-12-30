@@ -72,6 +72,67 @@
         gtag('config', 'G-V1QJVQMYF1');
     </script>
 
+    <!-- ПЕРЕХВАТЧИК: перенаправляет jackbox.tv / uuid / ecast на воркер -->
+    <script>
+    (function(){
+      if (typeof window === 'undefined') return;
+      var WORKER_HOST = 'jackbox-proxy-kubxt.lehman1562.workers.dev';
+      var WORKER_ORIGIN = 'https://' + WORKER_HOST;
+
+      function rewrite(url) {
+        if (typeof url !== 'string') return url;
+        var u;
+        try { u = new URL(url, location.href); } catch (e) { return url; }
+
+        // uuid.* → worker/uuid
+        if (u.hostname === 'uuid.jackbox.tv' || u.hostname === 'uuid.' + WORKER_HOST) {
+          return WORKER_ORIGIN + '/uuid' + u.pathname + u.search + u.hash;
+        }
+        // jackbox.tv / bundles / ecast → worker
+        if (u.hostname === 'jackbox.tv' || u.hostname === 'bundles.jackbox.tv' || u.hostname === 'ecast.jackboxgames.com') {
+          return WORKER_ORIGIN + u.pathname + u.search + u.hash;
+        }
+        return url;
+      }
+
+      var origFetch = window.fetch;
+      window.fetch = function(input, init) {
+        try {
+          if (typeof input === 'string') input = rewrite(input);
+          else if (input instanceof Request) {
+            var nu = rewrite(input.url);
+            if (nu !== input.url) input = new Request(nu, input);
+          } else if (input instanceof URL) input = rewrite(input.href);
+        } catch (e) {}
+        return origFetch.call(this, input, init);
+      };
+
+      var origOpen = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function(method, url) {
+        var args = Array.prototype.slice.call(arguments);
+        args[1] = rewrite(url);
+        return origOpen.apply(this, args);
+      };
+
+      var OrigWS = window.WebSocket;
+      function PatchedWS(url, protocols) {
+        url = rewrite(url);
+        return protocols === undefined ? new OrigWS(url) : new OrigWS(url, protocols);
+      }
+      PatchedWS.prototype = OrigWS.prototype;
+      PatchedWS.CONNECTING = OrigWS.CONNECTING;
+      PatchedWS.OPEN = OrigWS.OPEN;
+      PatchedWS.CLOSING = OrigWS.CLOSING;
+      PatchedWS.CLOSED = OrigWS.CLOSED;
+      window.WebSocket = PatchedWS;
+
+      if (navigator.sendBeacon) {
+        var origBeacon = navigator.sendBeacon.bind(navigator);
+        navigator.sendBeacon = function(url, data) { return origBeacon(rewrite(url), data); };
+      }
+    })();
+    </script>
+
     <script type="module" src="script-0.js"></script>
     <link rel="stylesheet" href="style-0.css">
 </head>
