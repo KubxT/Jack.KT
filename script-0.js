@@ -14054,6 +14054,12 @@ const _g = "production",
                     base: "main/pp7/everyday",
                     version: "5.3.0"
                 },
+                fakinitxl: {
+                    file: "C8bsYT5j.js",
+                    css: ["CHvxMuiS.css", "DlMMENF.css"],
+                    base: "main/standalone/fakinitxl",
+                    version: "5.3.0"
+                },
                 "jackbox-talks": {
                     file: "script.js",
                     css: ["assets/style-0.css"],
