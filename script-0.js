@@ -13712,7 +13712,6 @@ class xg {
         var i, s;
         const r = ((s = e == null ? void 0 : (i = e.route).handler) == null ? void 0 : s.call(i, e)) ?? (e == null ? void 0 : e.route);
         if (!e || !r) {
-            this.redirect("/", e);
             return
         }
         if (r.debugLoad) {
