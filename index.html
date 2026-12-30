@@ -61,6 +61,25 @@
         }
         .kubxt-banner-card h3 { margin: 0 0 4px; font-size: 16px; font-weight: 700; }
         .kubxt-banner-card p { margin: 0; font-size: 12px; opacity: .85; }
+
+        /* === Замена логотипа jackbox.tv в шапке на Jack.KubxT === */
+        .logo[data-v-604bf824] {
+            background-image: none !important;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: auto !important;
+            padding: 0 8px;
+        }
+        .logo[data-v-604bf824]::after {
+            content: "Jack.KubxT";
+            color: #fff;
+            font-weight: 700;
+            font-size: 18px;
+            font-style: italic;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
     </style>
 
     <!-- Google Analytics: gtag должен быть определён до script-0.js -->
@@ -84,11 +103,9 @@
         var u;
         try { u = new URL(url, location.href); } catch (e) { return url; }
 
-        // uuid.* → worker/uuid
         if (u.hostname === 'uuid.jackbox.tv' || u.hostname === 'uuid.' + WORKER_HOST) {
           return WORKER_ORIGIN + '/uuid' + u.pathname + u.search + u.hash;
         }
-        // jackbox.tv / bundles / ecast → worker
         if (u.hostname === 'jackbox.tv' || u.hostname === 'bundles.jackbox.tv' || u.hostname === 'ecast.jackboxgames.com') {
           return WORKER_ORIGIN + u.pathname + u.search + u.hash;
         }
