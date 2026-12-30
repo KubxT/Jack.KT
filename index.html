@@ -63,6 +63,15 @@
         .kubxt-banner-card p { margin: 0; font-size: 12px; opacity: .85; }
     </style>
 
+    <!-- Google Analytics: gtag должен быть определён до script-0.js -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-V1QJVQMYF1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-V1QJVQMYF1');
+    </script>
+
     <script type="module" src="script-0.js"></script>
     <link rel="stylesheet" href="style-0.css">
 </head>
