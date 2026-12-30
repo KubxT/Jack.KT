@@ -2,11 +2,13 @@
   {
     "href": "https://kubxt.github.io/Jack.KT/",
     "src": "https://kubxt.github.io/Jack.KT/main/@connect/assets/FakinItXLRusBanner.webp",
-    "text": "Ранний доступ перевода Притворись-ка! XL"
+    "text": "Ранний доступ перевода Притворись-ка! XL",
+    "locale": "ru"
   },
   {
     "href": "https://www.youtube.com/@KubxT",
     "src": "https://kubxt.github.io/Jack.KT/main/@connect/assets/YoutubeChannelBanner.webp",
-    "text": "Мы на Youtube!"
+    "text": "Мы на Youtube!",
+    "locale": "ru"
   }
 ]
