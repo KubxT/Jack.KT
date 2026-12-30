@@ -24569,9 +24569,7 @@ const mj = {
     yj = {
         CART: {
             CHECK_OUT: "Глянь",
-            EMPTY: "Твой 
-            
-            ping Cart",
+            EMPTY: "Твой ping Cart",
             TOTAL: "Всего"
         }
     },
