@@ -12263,7 +12263,6 @@ class TG {
                 text: `*Domain:* ${window.location.hostname}`
             }];
         try {
-            const h = "https://hooks.slack.com/services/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",
                 T = {
                     unfurl_links: !1,
                     blocks: [{
