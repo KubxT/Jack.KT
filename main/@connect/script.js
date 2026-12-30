@@ -37639,7 +37639,7 @@ const Sue = Ur(Tue, [
                     const r = new Date(t.end);
                     if (e > r) return !1
                 }
-                return !(!t.locale && this.$i18n.locale !== "en" || t.locale && this.$i18n.locale !== t.locale)
+                return !0
             },
             onClick(t) {
                 window.open(t.url, "_blank"), la.bannerClick(t.url, "connect")
