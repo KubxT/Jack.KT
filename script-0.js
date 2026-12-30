@@ -3033,6 +3033,15 @@ const Fu = [{
         directory: "ppad/fakinit2",
         categoryId: "FakinIt2Game",
         features: ["moderation", "kicking"]
+    },
+    {
+        name: "Притворись-ка! XL",
+        tag: "fakinitxl",
+        wrapper: "vue",
+        isPublic: !1,
+        directory: "standalone-fakinitxl",
+        categoryId: "FakinIt2Game",
+        features: ["moderation", "kicking"]
     }, {
         name: "Dirty Drawful",
         tag: "drawful3",
