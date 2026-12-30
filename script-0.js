@@ -3037,7 +3037,7 @@ const Fu = [{
     {
         name: "Притворись-ка! XL",
         tag: "fakinitxl",
-        wrapper: "vue",
+        wrapper: "marionette",
         isPublic: !1,
         directory: "standalone-fakinitxl",
         categoryId: "FakinIt2Game",
