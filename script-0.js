@@ -3037,11 +3037,12 @@ const Fu = [{
     {
         name: "Притворись-ка! XL",
         tag: "fakinitxl",
-        wrapper: "marionette",
-        isPublic: !1,
-        directory: "standalone-fakinitxl",
-        categoryId: "FakinIt2Game",
-        features: ["moderation", "kicking"]
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "standalone/fakinitxl",
+        features: ["moderation", "kicking"],
+        categoryId: "FakinItXLGame",
+        galleryId: "fakin-it-xl"
     }, {
         name: "Dirty Drawful",
         tag: "drawful3",
