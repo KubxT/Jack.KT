@@ -24495,25 +24495,25 @@ class Ej {
     }
 }
 const mj = {
-        BACK: "Back",
-        CANCEL: "Cancel",
-        CLOSE: "Close",
-        CONFIRM: "Confirm",
-        CREATE: "Create",
-        DELETE: "Delete",
-        DONE: "Done",
-        EDIT: "Edit",
-        OK: "OK",
-        NEXT: "Next",
-        NO: "No",
-        PLAY: "Play",
-        PUBLISH: "Publish",
-        REMOVE: "Remove",
-        RESET: "Reset",
-        SUBMIT: "Submit",
-        TRY_AGAIN: "Try Again",
-        UNDO: "Undo",
-        YES: "Yes"
+        BACK: "Назад",
+        CANCEL: "Отмена",
+        CLOSE: "Закрыть",
+        CONFIRM: "Подтвердить",
+        CREATE: "Создать",
+        DELETE: "Удалить",
+        DONE: "Готово",
+        EDIT: "Редактировать",
+        OK: "ОК",
+        NEXT: "Следующий",
+        NO: "Нет",
+        PLAY: "Играть",
+        PUBLISH: "Выложить",
+        REMOVE: "Убрать",
+        RESET: "Сбросить",
+        SUBMIT: "Отправить",
+        TRY_AGAIN: "Попробуй ещё раз",
+        UNDO: "Отменить",
+        YES: "Да"
     },
     gj = {
         UGC: {
@@ -24524,54 +24524,55 @@ const mj = {
         }
     },
     _j = {
-        DISCONNECTED: "You have been disconnected.",
-        DRAWING_NOTHING: "You have to draw something!",
-        PLAYER_KICKED: "You have been kicked from the game by a moderator.",
-        ROOM_DESTROYED: "Thanks for playing!",
-        ROOM_DISCONNECTED: "Disconnected",
-        TEXT_NAUGHTY: "I’m afraid you can’t write that. Please be respectful of other players.",
-        TEXT_NOTHING: "You can’t enter nothing!",
-        TITLE: "Error"
+        DISCONNECTED: "Вы были отключены.",
+        DRAWING_NOTHING: "Ты должен что-нибудь нарисовать!",
+        PLAYER_KICKED: "Ты был кикнут модератором",
+        ROOM_DESTROYED: "Спасибо за игру!",
+        ROOM_DISCONNECTED: "Отключен.",
+        TEXT_NAUGHTY: "К сожалению вы не можете это написать. Пожалуйста, проявляйте уважение к другим игрокам!",
+        TEXT_NOTHING: "Ты не можешь отправить воздух!",
+        TITLE: "Ошибка"
     },
     Tj = "LOADING",
     vj = {
-        JOINED_COUNT: "{count} of {maxPlayers} players joined",
-        PLAYERS_NEEDED: "1 player needed to start | {count} players needed to start",
-        WAITING_FOR_VIP: "Waiting for {name} to start the game",
-        WAITING_FOR_GAMEPAD: "Waiting for the game to start",
-        WAITING_FOR_NEW_GAME: "Waiting for a new game to start",
-        GAME_STARTING: "Game is starting",
-        BUTTON_START: "Press to Start",
-        BUTTON_CANCEL: "Press to Cancel"
+        JOINED_COUNT: "{count} из {maxPlayers} игроков",
+        PLAYERS_NEEDED: "1 игрок нужен для начала | {count} игроков нужно для начала",
+        WAITING_FOR_VIP: "Ожидаем {name} для начала игры",
+        WAITING_FOR_GAMEPAD: "Ожидаем игру для начала",
+        WAITING_FOR_NEW_GAME: "Ждём новую игру для начала",
+        GAME_STARTING: "Игра начинается",
+        BUTTON_START: "Нажмите для начала",
+        BUTTON_CANCEL: "Нажмите для отмены"
     },
     bj = {
-        GALLERY_LINK: "Visit the Gallery",
-        NEW_GAME_STARTED: "A new game has started",
-        PLAY_AGAIN: "Play again?",
-        THANKS_FOR_PLAYING: "Thanks for playing!",
-        BUTTON_GO_TO_GAME: "Go to game",
-        BUTTON_GO_TO_JACKBOX: "Back to jackbox.tv",
-        BUTTON_SAME_PLAYERS: "Same players",
-        BUTTON_NEW_PLAYERS: "New players"
+        GALLERY_LINK: "Посмотреть галерею",
+        NEW_GAME_STARTED: "Новая игра уже началась",
+        PLAY_AGAIN: "Играть снова?",
+        THANKS_FOR_PLAYING: "Спасибо за игру!",
+        BUTTON_GO_TO_GAME: "Перейти к игре",
+        BUTTON_GO_TO_JACKBOX: "Вернутся обратно в Jack.KubxT",
+        BUTTON_SAME_PLAYERS: "Такие же игроки",
+        BUTTON_NEW_PLAYERS: "Новые игроки"
     },
     xj = {
-        AND: "AND",
-        OR: "OR"
+        AND: "И",
+        OR: "ИЛИ"
     },
     Rj = {
-        BUTTON_SKIP: "Skip",
-        BUTTON_NEXT: "Next",
-        BUTTON_DONE: "Let’s Go!"
+        BUTTON_SKIP: "Пропустить",
+        BUTTON_NEXT: "Следующий",
+        BUTTON_DONE: "Погнали!"
     },
     Sj = {
-        NAME: "AUDIENCE"
+        NAME: "Зрители"
     },
     yj = {
         CART: {
-            CHECK_OUT: "Check out",
-            EMPTY: "Your cart is empty",
-            TITLE: "Shopping Cart",
-            TOTAL: "Total"
+            CHECK_OUT: "Глянь",
+            EMPTY: "Твой 
+            
+            ping Cart",
+            TOTAL: "Всего"
         }
     },
     Aj = {
