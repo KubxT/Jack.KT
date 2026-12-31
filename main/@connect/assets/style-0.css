@@ -96,7 +96,7 @@
 }
 
 .jbg.schemable.theme-dark[data-v-2032aa39] {
-    --accent: #4254F4;
+    --accent: #f44242;
     --alert: #ce4949;
     --shadows: rgb(4, 9, 14, .5);
     --backgroundPrimary: #0a1420;
@@ -111,7 +111,7 @@
 
 @media (prefers-color-scheme: dark) {
     .jbg.schemable.theme-device[data-v-2032aa39] {
-        --accent: #4254F4;
+        --accent: #f44242;
         --alert: #ce4949;
         --shadows: rgb(4, 9, 14, .5);
         --backgroundPrimary: #0a1420;
@@ -126,7 +126,7 @@
 }
 
 .jbg[data-v-2032aa39] {
-    --accent: #4254F4;
+    --accent: #f44242;
     --alert: #cf2929;
     --shadows: rgba(128, 128, 128, .4);
     --backgroundPrimary: #fff;
@@ -272,9 +272,9 @@
 .jbg .loading[data-v-2032aa39]:after {
     width: 12px;
     height: 12px;
-    border: 2px solid #0E167D;
+    border: 2px solid #2e0e0e;
     border-radius: 50%;
-    background: #4254f4;
+    background: #f44242;
     animation-fill-mode: both;
     animation: loading-2032aa39 1.5s infinite ease-in-out
 }
@@ -315,11 +315,11 @@
     20%,
     80%,
     to {
-        background-color: #0e167d
+        background-color: #2e0e0e
     }
 
     50% {
-        background-color: #4254f4
+        background-color: #f44242
     }
 }
 
