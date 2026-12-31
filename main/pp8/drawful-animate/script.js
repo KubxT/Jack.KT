@@ -11611,7 +11611,7 @@ var lae = cP((zae, A1) => {
                     text: `*Domain:* ${window.location.hostname}`
                 }];
             try {
-                const f = "https://hooks.slack.com/services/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",
+                const f = "https://example.invalid/slack/services/T02PQ53FN/B059BJPCG1F/d54FMCwF1YWnHDJs4ZLnZfcP",
                     _ = {
                         unfurl_links: !1,
                         blocks: [{
@@ -12952,7 +12952,7 @@ ${r}`
         }
         static async sendToSlack(t, r) {
             const n = Mh(r.room.appTag),
-                s = "https://hooks.slack.com/services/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",
+                s = "https://example.invalid/slack/services/T02PQ53FN/B058YRJ04FM/kRwNGPR9mcq9Ege4UX6iBcs5",
                 o = {
                     good: ":large_green_circle:",
                     meh: ":large_yellow_circle:",

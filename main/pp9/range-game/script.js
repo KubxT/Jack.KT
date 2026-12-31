@@ -11160,7 +11160,7 @@ var Che = QD((Ihe, y$) => {
                     text: `*Domain:* ${window.location.hostname}`
                 }];
             try {
-                const f = "https://hooks.slack.com/services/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",
+                const f = "https://example.invalid/slack/services/T02PQ53FN/B03RYPZF8H2/2cmGzj1wZ11VH0JM5dURNdp0",
                     g = `*${(l=n==null?void 0:n.name)!=null?l:this.room.appTag} :${this.room.appTag}:* (${s}, ${a}) 
 
  From: ${this.client.name},
@@ -12627,7 +12627,7 @@ ${r}`,
                     TV_SENTRY_ALLOWED_URLS: "/(http|https):\\/\\/(\\S*\\.)?jackbox\\.tv/i",
                     TV_SENTRY_DSN: "https://bb026273d98c4b99ab11c1de369f521f@o420318.ingest.sentry.io/6387933",
                     TV_SENTRY_RATE: "0.2",
-                    TV_SLACK_DEBUG: "https://hooks.slack.com/services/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",
+                    TV_SLACK_DEBUG: "https://example.invalid/slack/services/T02PQ53FN/B03RYPZF8H2/2cmGzj1wZ11VH0JM5dURNdp0",
                     TV_TWITCH_CLIENT_ID: "yn2iepd23vskpmkzgeg2lkfsct7gsc",
                     BASE_URL: "https://bundles.jackbox.tv/main/pp9-range-game/",
                     MODE: "production",

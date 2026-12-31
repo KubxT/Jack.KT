@@ -11771,7 +11771,7 @@ class DK {
                 text: `*Domain:* ${window.location.hostname}`
             }];
         try {
-            const p = "https://hooks.slack.com/services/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",
+            const p = "https://example.invalid/slack/services/T02PQ53FN/B059BJPCG1F/d54FMCwF1YWnHDJs4ZLnZfcP",
                 m = {
                     unfurl_links: !1,
                     blocks: [{
@@ -19564,7 +19564,7 @@ class im {
     }
     static async sendToSlack(e, r) {
         const n = Zo(r.room.appTag),
-            s = "https://hooks.slack.com/services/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",
+            s = "https://example.invalid/slack/services/T02PQ53FN/B058YRJ04FM/kRwNGPR9mcq9Ege4UX6iBcs5",
             a = {
                 good: ":large_green_circle:",
                 meh: ":large_yellow_circle:",
