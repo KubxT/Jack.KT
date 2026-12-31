@@ -35948,57 +35948,57 @@ const Lae = Ur(Sae, [
     };
 Hs("");
 const wae = {
-        LABEL: "BRANCH",
-        REFRESH_REQUIRED: "Refresh Required",
-        PREFERRED: "PREFERRED BRANCH",
-        SELECT: "Select a Branch",
-        WAITING: "Waiting for Room"
+        LABEL: "ВЕТКА",
+        REFRESH_REQUIRED: "Требуется обновление",
+        PREFERRED: "ПРЕДПОЧИТАЕМАЯ ВЕТКА",
+        SELECT: "Выберите ветку",
+        WAITING: "Ожидание комнаты"
     },
     Oae = {
-        ACCEPT_ALL: "Got it!",
+        ACCEPT_ALL: "Окей!",
         CONSENT_MODAL: {
-            ARIA: "Cookie consent form"
+            ARIA: "Форма согласия на использование файлов cookie"
         },
-        DESCRIPTION: "We use cookies to improve your game experience and analyze website traffic. Find out more in our [pp]Privacy Policy[/pp].",
-        REJECT_ALL: "Opt out"
+        DESCRIPTION: "Мы используем файлы cookie, чтобы улучшить игровой процесс и проанализировать посещаемость сайта. Подробнее читайте в нашей [pp]Политике конфиденциальности[/pp].",
+        REJECT_ALL: "Отказаться"
     },
     Iae = {
-        UNSUPPORTED_BROWSER: "This game is not supported on this browser. View '?' or HELP to see a list of compatible browsers.",
-        ROOM_IS_FULL: "The game is full",
-        ROOM_NOT_FOUND: "Room not found",
-        AUDIENCE_IS_FULL: "The audience is full",
-        UNABLE_TO_CONNECT: "Unable to connect to the Jackbox Games server. This is commonly caused by adblockers or privacy extensions.",
-        UNABLE_TO_PRELOAD: "Unable to preload this game bundle",
-        KICKED: "You cannot join because you have been kicked by a moderator",
-        REQUIRES_TWITCH_LOGIN: "Game requires Twitch login",
-        ROOM_IS_LOCKED: "Game is locked",
-        INCORRECT_PASSWORD: "Incorrect password",
-        GENERIC: "Error joining this game",
-        FILTER_NAME: "This game has profanity filters enabled. Please pick a different name."
+        UNSUPPORTED_BROWSER: "Эта игра не поддерживается в данном браузере. Нажмите «?» или HELP, чтобы просмотреть список совместимых браузеров.",
+        ROOM_IS_FULL: "В игре полно игроков",
+        ROOM_NOT_FOUND: "Комната не найдена",
+        AUDIENCE_IS_FULL: "Зрителей уже полно",
+        UNABLE_TO_CONNECT: "Не удалось подключиться к серверу Jackbox Games. Обычно это происходит из-за блокировщиков рекламы или расширений для защиты конфиденциальности.",
+        UNABLE_TO_PRELOAD: "Не удалось предварительно загрузить этот игровой пакет",
+        KICKED: "Вы не можете присоединиться, так как были исключены модератором",
+        REQUIRES_TWITCH_LOGIN: "Игра требует входа через Twitch",
+        ROOM_IS_LOCKED: "Игра заблокирована",
+        INCORRECT_PASSWORD: "Неверный пароль",
+        GENERIC: "Ошибка при входа в игру",
+        FILTER_NAME: "В этой игре включены фильтры нецензурной лексики. Пожалуйста, выберите другое имя."
     },
     Nae = {
-        NAME: "NAME",
-        NAME_PLACEHOLDER: "ENTER YOUR NAME",
-        PASSWORD_PLACEHOLDER: "ENTER 5-DIGIT PASSWORD",
-        PASSWORD_REQUIRED_TITLE: "Password required",
-        PASSWORD_REQUIRED_BODY: "Please enter the password or join as an audience member",
-        PASSWORD_JOIN_AS_PLAYER: "Join as Player",
-        PASSWORD_JOIN_AS_AUDIENCE: "Join Audience",
-        ROOM_CODE: "ROOM CODE",
-        ROOM_CODE_PLACEHOLDER: "ENTER 4-LETTER CODE"
+        NAME: "ИМЯ",
+        NAME_PLACEHOLDER: "НАПИШИТЕ СВОЁ ИМЯ",
+        PASSWORD_PLACEHOLDER: "НАПИШИТЕ 5-ЗНАЧНЫЙ ПАРОЛЬ",
+        PASSWORD_REQUIRED_TITLE: "Пароль нужен",
+        PASSWORD_REQUIRED_BODY: "Пожалуйста, напишите пароль или заходите как зритель",
+        PASSWORD_JOIN_AS_PLAYER: "Зайти как игрок",
+        PASSWORD_JOIN_AS_AUDIENCE: "Зайти как зритель",
+        ROOM_CODE: "КОД КОМНАТЫ",
+        ROOM_CODE_PLACEHOLDER: "НАПИШИТЕ 4-ЗНАЧНЫЙ КОД КОМНАТЫ"
     },
-    Pae = "Link to Jackbox Games Homepage",
+    Pae = "Ссылка на главную страницу Jackbox Games",
     Uae = {
-        APPEARANCE: "APPEARANCE",
-        DARK: "dark",
-        HELP: "HELP",
+        APPEARANCE: "ОФОРМЛЕНИЕ",
+        DARK: "тёмная",
+        HELP: "ПОМОЩЬ",
         TWITCH: "TWITCH",
-        LIGHT: "light",
-        LOGOUT: "LOGOUT",
-        MERCH: "MERCH",
-        PAST_GAMES: "PAST GAMES",
-        MAILING_LIST: "MAILING LIST",
-        MODERATOR: "MODERATOR"
+        LIGHT: "светлая",
+        LOGOUT: "ВЫЙТИ",
+        MERCH: "МЕРЧ",
+        PAST_GAMES: "ПРОШЛЫЕ ИГРЫ",
+        MAILING_LIST: "РАССЫЛКА",
+        MODERATOR: "МОДЕРАТОР"
     },
     Dae = {
         CALL_TO_ACTION: {
@@ -36016,28 +36016,28 @@ from your past games list.`,
         }
     },
     Bae = {
-        EMPTY: "No Past Games Yet",
-        MANAGE: "MANAGE",
-        TITLE: "YOUR PAST GAMES"
+        EMPTY: "Нету ещё прошлых игр",
+        MANAGE: "УПРАВЛЯТЬ",
+        TITLE: "ТВОИ ПРОШЛЫЕ ИГРЫ"
     },
     Mae = {
-        TITLE: "RECENT GAMES",
+        TITLE: "ПРОШЛЫЕ ИГРЫ",
         VIEW_ALL: {
-            BUTTON: "VIEW ALL",
-            LINK: "VIEW ALL PAST GAMES"
+            BUTTON: "ПОКАЗАТЬ ВСЕ",
+            LINK: "ПОКАЗАТЬ ВСЕ ПРОШЛЫЕ ИГРЫ"
         }
     },
     $ae = {
-        GAME_FULL: "Game is full",
-        GAME_STARTED: "Game has started",
-        ROOM_NOT_FOUND: "Room not found"
+        GAME_FULL: "В игре полно игроков",
+        GAME_STARTED: "Игра уже началась",
+        ROOM_NOT_FOUND: "Комната не найдена"
     },
     Kae = {
-        GAME_FULL: "GAME IS FULL",
-        GAME_STARTED: "GAME HAS STARTED",
-        JOIN_AUDIENCE: "JOIN AUDIENCE",
-        RECONNECT: "RECONNECT",
-        TWITCH_LOGIN: "LOGIN WITH TWITCH"
+        GAME_FULL: "В ИГРЕ ПОЛНО ИГРОКОВ",
+        GAME_STARTED: "ИГРА УЖЕ НАЧАЛАСЬ",
+        JOIN_AUDIENCE: "ЗАЙТИ КАК ЗРИТЕЛЬ",
+        RECONNECT: "ПЕРЕЗАЙТИ",
+        TWITCH_LOGIN: "ЗАЙТИ С TWITCH АККАУНТОМ"
     },
     kae = {
         CAMERA: "[b]HEADS UP:[/b] We’re not detecting a camera, but you can still play the game without a photo. If this seems wrong, try joining with a different browser.",
