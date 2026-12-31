@@ -9,6 +9,11 @@
       "href": "https://www.youtube.com/@KubxT",
       "src": "https://kubxt.github.io/Jack.KT/main/@connect/assets/YoutubeChannelBanner.webp",
       "text": "Мы на Youtube!"
+    },
+    {
+      "href": "https://kubxt.github.io/KubxT",
+      "src": "https://kubxt.github.io/Jack.KT/main/@connect/assets/KubxTSiteBanner.webp",
+      "text": "У нас есть свой сайт!"
     }
   ]
 }
