@@ -17,8 +17,7 @@
     <meta property="og:image" content="./apple-touch-icon.png">
 
     <meta name="mobile-web-app-capable" content="yes">
-    <meta name="supported-color-schemes" content="">
-    <meta name="color-scheme" content="#2e0e0e">
+    <meta name="color-scheme" content="dark">
     <meta name="theme-color" content="#2e0e0e">
 
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -47,8 +46,8 @@
             cursor: pointer; color: #f5f7f7; fill: #ce4949; animation: none;
         }
         @keyframes loader-loading {
-            0% { fill: #1f2937; }
-            100% { fill: #353f4d; }
+            0% { fill: #6b2020; }
+            100% { fill: #a03030; }
         }
 
         .logo[data-v-604bf824] {
@@ -146,6 +145,8 @@
             --accent: #ff4d4d !important;
             --backgroundPrimary: #2e0e0e !important;
             --backgroundSecondary: #3a1212 !important;
+            --inputPrimary: #4a1a1a !important;
+            --inputSecondary: #5a2424 !important;
         }
         body, .jbg, .form, .form[data-v-d720b942] {
             background-color: #2e0e0e !important;
@@ -156,6 +157,11 @@
         .bottom-logo,
         .bottom-logo[data-v-604bf824] {
             display: none !important;
+        }
+        input#roomcode,
+        input#username {
+            background-color: #4a1a1a !important;
+            border-color: #5a2424 !important;
         }
         button[type="submit"],
         .btn-primary,
